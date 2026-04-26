@@ -1,0 +1,13 @@
+sm1
+none
+
+you head right to a large expanse of tall buildings and complexes. 
+it would be cool to admire the beauty of it all if they werent crumbling...
+you should probably get out of there so you dont die
+
+Admire the buildings.
+right_end1.txt
+Explore elsewhere.
+right_1.txt
+
+RW_42 - Kayava

@@ -1,0 +1,21 @@
+{
+	"id": "Koshi",
+	"name": "The Kosher",
+	"description": "slugcat",
+	"features": {
+		"color": "2f5ca3",
+
+		"food_min": 2,
+		"food_max": 8,
+		"the_mark": true,
+		"start_room": [ "DS_RIVSTART", "LF_H01" ],
+		"karma": 2,
+		"karma_cap": 4,
+		"guide_overseer": 2,
+		"lung_capacity": [1.9, 0.7],
+		"walk_speed": [0.8, 0.4],
+		"select_menu_scene": "Slugcat_Koshi",
+		"select_menu_scene_ascended": "Ghost_Koshi",
+		"koshercat/mean_lizards": 0.8
+	}
+}

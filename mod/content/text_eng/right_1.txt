@@ -1,0 +1,14 @@
+sm2
+ko1
+
+as you wander the tall expanses of buildings you spot someone.
+they look sickly and tired.
+you really dont want to approach them.
+they might have a virus or some sort of disease.
+
+approach them anyways
+right_2.txt
+ew. no.
+right_end2.txt
+
+RW_42 - Kayava

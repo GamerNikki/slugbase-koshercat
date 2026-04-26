@@ -1,0 +1,18 @@
+{
+	"id": "slugbot",
+	"name": "The Slugbot",
+	"description": "[MISSION: Recover Lost assets]",
+	"features": {
+		"color": "bfbfbf",
+		"food_min": 0,
+		"food_max": 5,
+		"start_room": ["SS_S04"],
+		"karma": 2,
+		"karma_cap": 4,
+		"guide_overseer": 2,
+		"lung_capacity": [1.9, 0.7],
+		"walk_speed": [1.8, 1.4],
+		"select_menu_scene": "Slugcat_slugbot",
+		"select_menu_scene_ascended": "Ghost_slugbot",
+	}
+}

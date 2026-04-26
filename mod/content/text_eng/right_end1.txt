@@ -1,0 +1,11 @@
+sm5
+none
+
+as you stare at the beauty that is the nature taking over these tall buildings. 
+a large concrete ball covered in vines falls and lands on you, crushing you...
+at least it was nice to look at before you died...
+
+RESTART
+start.txt
+
+FADE

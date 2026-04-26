@@ -1,0 +1,10 @@
+﻿{
+	"id": "stack256.koshercat",
+	"name": "KosherCat",
+	"version": "1.6.0",
+	"authors": "Stack_256",
+	"description": "Koshicat",
+	"requirements": [ "slime-cubed.slugbase" ],
+	"requirements_names": [ "SlugBase" ],
+	"tags": [ "Custom Slugcat" ]
+}
